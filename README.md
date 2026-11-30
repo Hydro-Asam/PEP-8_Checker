@@ -7,7 +7,7 @@ Uruchomienie lokalnie(terminal linux):
 
 Utwórz środowisko poleceniem: python3 -m venv .venv 
 
-Włącz środowisko source: .venv/bin/activate 
+Włącz środowisko source .venv/bin/activate 
 
 Przy aktywnym (.venv) wpisz: pip install -r requirements.txt 
 
