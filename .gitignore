@@ -7,5 +7,5 @@ ENV/
 .env
 .vscode/
 .idea/
-samples_metrics.csv/
+samples_metrics.csv
 samples/
